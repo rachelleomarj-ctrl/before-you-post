@@ -1,0 +1,559 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080b1c">
+    <meta name="description" content="قبل ما تكبس نشر - مبادرة رقمية لتعزيز الوعي والمسؤولية على وسائل التواصل الاجتماعي">
+    <title>قبل ما تكبس نشر | مبادرة الوعي الرقمي</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="scroll-progress" id="scrollProgress"></div>
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+    <div class="ambient ambient-three"></div>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <a href="#home" class="brand">
+            <span class="brand-icon">✦</span>
+            <span>قبل ما تكبس <strong>نشر</strong></span>
+        </a>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="#home">الرئيسية</a>
+            <a href="#about">عن المبادرة</a>
+            <a href="#scenarios">مواقف واقعية</a>
+            <a href="#quiz">اختبر وعيك</a>
+            <a href="#challenges">التحديات</a>
+            <a href="#pledge">التعهد</a>
+        </nav>
+
+        <a href="#scenarios" class="nav-button">ابدأ التجربة <span>↗</span></a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة">
+            <span></span><span></span><span></span>
+        </button>
+    </header>
+
+
+    <main>
+
+        <!-- HERO -->
+        <section class="hero section" id="home">
+
+            <div class="hero-content reveal">
+                <div class="eyebrow">
+                    <span class="live-dot"></span>
+                    مبادرة رقمية للوعي والمشاركة المجتمعية
+                </div>
+
+                <h1>
+                    قبل ما تكبس
+                    <span class="gradient-text">نشر.</span>
+                </h1>
+
+                <h2 class="hero-subtitle">
+                    فكّر بالكلمة،<br>
+                    فقد تصنع فرقاً.
+                </h2>
+
+                <p class="hero-description">
+                    خلف كل شاشة إنسان، وخلف كل كلمة أثر.
+                    تعلّم كيف تجعل وجودك على وسائل التواصل
+                    مصدراً للإيجابية والاحترام والتغيير.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#scenarios" class="primary-button">
+                        اكتشف التجربة <span>←</span>
+                    </a>
+                    <a href="#about" class="secondary-button">
+                        اكتشف المبادرة
+                    </a>
+                </div>
+
+                <div class="hero-social-proof">
+                    <div class="avatar-stack">
+                        <span>💜</span><span>💙</span><span>✨</span>
+                    </div>
+                    <div>
+                        <strong>كُن جزءاً من التغيير</strong>
+                        <small>وعي رقمي يبدأ بقرار منك</small>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-visual reveal">
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+                <div class="hero-glow"></div>
+
+                <div class="main-visual-card">
+                    <div class="visual-top">
+                        <span class="visual-label">DIGITAL IMPACT</span>
+                        <span class="visual-status">● LIVE</span>
+                    </div>
+
+                    <div class="visual-symbol">✦</div>
+
+                    <h3>كلمتك تصنع أثراً</h3>
+                    <p>اختر أن تكون سبباً في الخير، لا في الأذى.</p>
+
+                    <div class="visual-message">
+                        <span>💬</span>
+                        <div>
+                            <strong>فكّر قبل أن تنشر</strong>
+                            <small>كل منشور يحمل مسؤولية</small>
+                        </div>
+                        <span class="message-check">✓</span>
+                    </div>
+
+                    <div class="visual-footer">
+                        <span>RESPECT</span>
+                        <span>•</span>
+                        <span>THINK</span>
+                        <span>•</span>
+                        <span>SHARE GOOD</span>
+                    </div>
+                </div>
+
+                <div class="floating-card float-top">
+                    <span>💙</span>
+                    <div><strong>كن إيجابياً</strong><small>انشر الخير</small></div>
+                </div>
+
+                <div class="floating-card float-bottom">
+                    <span>🛡️</span>
+                    <div><strong>كن مسؤولاً</strong><small>احترم الآخرين</small></div>
+                </div>
+            </div>
+
+            <div class="hero-bottom">
+                <span>01 / 06</span>
+                <span>SCROLL TO DISCOVER</span>
+                <span class="scroll-arrow">↓</span>
+            </div>
+        </section>
+
+
+        <!-- ABOUT -->
+        <section class="section about-section" id="about">
+            <div class="section-heading reveal">
+                <span class="section-kicker">01 — THE MISSION</span>
+                <h2>العالم الرقمي يحتاج<br><span class="gradient-text">إلى وعي حقيقي.</span></h2>
+                <p>
+                    وسائل التواصل ليست مجرد تطبيقات نستخدمها،
+                    بل مساحة نصنع فيها أفكاراً ونؤثر في الآخرين.
+                </p>
+            </div>
+
+            <div class="about-grid">
+                <article class="info-card reveal">
+                    <div class="card-icon purple">◈</div>
+                    <span class="card-number">01</span>
+                    <h3>فكّر قبل النشر</h3>
+                    <p>تأكد من صحة المعلومة، وفكر في أثر كلماتك قبل مشاركتها.</p>
+                </article>
+
+                <article class="info-card reveal">
+                    <div class="card-icon blue">♡</div>
+                    <span class="card-number">02</span>
+                    <h3>احترم الآخرين</h3>
+                    <p>اختلاف الآراء لا يبرر الإساءة أو التنمر أو التقليل من الآخرين.</p>
+                </article>
+
+                <article class="info-card reveal">
+                    <div class="card-icon cyan">✧</div>
+                    <span class="card-number">03</span>
+                    <h3>انشر الإيجابية</h3>
+                    <p>استخدم منصاتك لنشر المعرفة والتشجيع والمبادرات المفيدة.</p>
+                </article>
+
+                <article class="info-card reveal">
+                    <div class="card-icon pink">◎</div>
+                    <span class="card-number">04</span>
+                    <h3>كن مسؤولاً</h3>
+                    <p>احترم الخصوصية، ولا تنشر صوراً أو معلومات دون إذن أصحابها.</p>
+                </article>
+            </div>
+        </section>
+
+
+        <!-- IMPACT QUOTE -->
+        <section class="quote-section reveal">
+            <div class="quote-mark">“</div>
+            <p>
+                ليس كل ما تستطيع نشره<br>
+                يستحق أن تنشره.
+            </p>
+            <span>فكّر بالأثر قبل الضغط على الزر.</span>
+        </section>
+
+
+        <!-- SCENARIOS -->
+        <section class="section scenarios-section" id="scenarios">
+
+            <div class="section-heading reveal">
+                <span class="section-kicker">02 — REAL LIFE SIMULATIONS</span>
+                <h2>ماذا ستفعل <span class="gradient-text">لو كنت مكانه؟</span></h2>
+                <p>
+                    مواقف قد تواجهك يومياً على الإنترنت.
+                    اختر تصرفك واكتشف أثر قرارك.
+                </p>
+            </div>
+
+            <div class="scenario-progress">
+                <span id="scenarioCounter">الموقف 1 من 4</span>
+                <div class="progress-track">
+                    <div class="progress-fill" id="scenarioProgress"></div>
+                </div>
+            </div>
+
+            <div class="scenario-card reveal" id="scenarioCard">
+                <div class="scenario-top">
+                    <span class="scenario-tag" id="scenarioTag">التنمر الإلكتروني</span>
+                    <span class="scenario-emoji" id="scenarioEmoji">💬</span>
+                </div>
+
+                <h3 id="scenarioTitle">تعليق جارح على صورة زميلك</h3>
+                <p id="scenarioDescription">
+                    نشرت إحدى زميلاتك صورة لها، وبدأ بعض الطلاب
+                    بكتابة تعليقات ساخرة ومؤذية عليها.
+                    ماذا ستفعل؟
+                </p>
+
+                <div class="scenario-options" id="scenarioOptions"></div>
+
+                <div class="scenario-feedback" id="scenarioFeedback" aria-live="polite" hidden>
+                    <div class="feedback-icon" id="feedbackIcon">✓</div>
+                    <div>
+                        <h4 id="feedbackTitle"></h4>
+                        <p id="feedbackText"></p>
+                    </div>
+                </div>
+
+                <div class="scenario-controls">
+                    <span class="scenario-hint">لا توجد إجابة عشوائية، هناك قرار مسؤول.</span>
+                    <button class="next-button" id="nextScenario" disabled>
+                        الموقف التالي ←
+                    </button>
+                </div>
+            </div>
+
+            <div class="scenario-dots" id="scenarioDots"></div>
+        </section>
+
+
+        <!-- DIGITAL THINKING -->
+        <section class="section thinking-section">
+            <div class="thinking-content reveal">
+                <span class="section-kicker">THE 5 SECOND RULE</span>
+                <h2>توقّف قليلاً<br><span class="gradient-text">قبل أن تضغط نشر.</span></h2>
+                <p>اسأل نفسك هذه الأسئلة الخمسة قبل مشاركة أي شيء.</p>
+
+                <div class="thinking-list">
+                    <div><span>01</span> هل هذه المعلومة صحيحة؟</div>
+                    <div><span>02</span> هل تحترم كلماتِي الآخرين؟</div>
+                    <div><span>03</span> هل أملك إذناً لنشر هذه الصورة؟</div>
+                    <div><span>04</span> هل يمكن أن تسبب مشاركتي أذى؟</div>
+                    <div><span>05</span> هل أقبل أن تُنشر عني هذه الكلمات؟</div>
+                </div>
+            </div>
+
+            <div class="thinking-art reveal">
+                <div class="thinking-circle">
+                    <div class="thinking-inner">
+                        <span>5</span>
+                        <small>SECONDS</small>
+                    </div>
+                </div>
+                <div class="thinking-orbit"></div>
+                <div class="thinking-caption">PAUSE. THINK. POST.</div>
+            </div>
+        </section>
+
+
+        <!-- QUIZ -->
+        <section class="section quiz-section" id="quiz">
+            <div class="section-heading reveal">
+                <span class="section-kicker">03 — TEST YOUR AWARENESS</span>
+                <h2>هل أنت <span class="gradient-text">واعٍ رقمياً؟</span></h2>
+                <p>اختبر معلوماتك واكتشف مستوى وعيك الرقمي من خلال هذا الاختبار.</p>
+            </div>
+
+            <div class="quiz-container reveal">
+                <div class="quiz-top">
+                    <span class="quiz-label">DIGITAL AWARENESS TEST</span>
+                    <span id="quizNumber">السؤال 1 / 6</span>
+                </div>
+
+                <div class="quiz-progress-track">
+                    <div class="quiz-progress-fill" id="quizProgress"></div>
+                </div>
+
+                <div class="quiz-question">
+                    <span class="question-icon" id="questionIcon">🧠</span>
+                    <h3 id="questionText">ما التصرف الصحيح عند مشاهدة تعليق يتضمن تنمراً إلكترونياً؟</h3>
+                </div>
+
+                <div class="quiz-answers" id="quizAnswers"></div>
+
+                <div class="quiz-explanation" id="quizExplanation" hidden aria-live="polite">
+                    <strong id="explanationTitle"></strong>
+                    <p id="explanationText"></p>
+                </div>
+
+                <div class="quiz-bottom">
+                    <span id="quizScore">النقاط: 0</span>
+                    <button id="nextQuestion" class="primary-button" disabled>السؤال التالي ←</button>
+                </div>
+
+                <div class="quiz-result" id="quizResult" hidden>
+                    <div class="result-symbol">🏆</div>
+                    <span class="section-kicker">YOUR RESULT</span>
+                    <h2 id="resultTitle">أنت واعٍ رقمياً!</h2>
+                    <div class="result-score" id="resultScore">0 / 6</div>
+                    <p id="resultMessage"></p>
+                    <button class="primary-button" id="restartQuiz">أعد الاختبار ↻</button>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- MOVING MESSAGE -->
+        <section class="marquee-section">
+            <div class="marquee-track">
+                <span>كُن سبباً في الخير ✦</span>
+                <span>فكّر قبل النشر ✦</span>
+                <span>احترم الاختلاف ✦</span>
+                <span>لا للتنمر الإلكتروني ✦</span>
+                <span>كلمتك لها أثر ✦</span>
+                <span>كُن سبباً في الخير ✦</span>
+                <span>فكّر قبل النشر ✦</span>
+                <span>احترم الاختلاف ✦</span>
+                <span>لا للتنمر الإلكتروني ✦</span>
+                <span>كلمتك لها أثر ✦</span>
+            </div>
+        </section>
+
+
+        <!-- CHALLENGES -->
+        <section class="section challenges-section" id="challenges">
+            <div class="section-heading reveal">
+                <span class="section-kicker">04 — SPREAD POSITIVITY</span>
+                <h2>تحدّاك اليوم أن <span class="gradient-text">تنشر الخير!</span></h2>
+                <p>ابدأ بخطوة صغيرة، فقد تكون سبباً في تغيير يوم شخص آخر.</p>
+            </div>
+
+            <div class="challenge-intro">
+                <div>
+                    <span>YOUR POSITIVE MISSION</span>
+                    <h3>مهمتك الرقمية لهذا اليوم</h3>
+                    <p>أنجز التحديات الإيجابية واجمع نقاط الوعي.</p>
+                </div>
+                <div class="challenge-score">
+                    <strong id="challengeScore">0</strong>
+                    <small>نقطة إيجابية</small>
+                </div>
+            </div>
+
+            <div class="challenge-grid" id="challengeGrid">
+
+                <article class="challenge-card reveal" data-points="20">
+                    <div class="challenge-icon">💜</div>
+                    <span class="challenge-type">KINDNESS</span>
+                    <h3>كلمة طيبة</h3>
+                    <p>اكتب رسالة تشجيع أو تقدير لشخص يستحقها.</p>
+                    <button class="challenge-button">أنجزت التحدي +20</button>
+                </article>
+
+                <article class="challenge-card reveal" data-points="20">
+                    <div class="challenge-icon">📚</div>
+                    <span class="challenge-type">KNOWLEDGE</span>
+                    <h3>انشر المعرفة</h3>
+                    <p>شارك معلومة مفيدة بعد التأكد من صحتها.</p>
+                    <button class="challenge-button">أنجزت التحدي +20</button>
+                </article>
+
+                <article class="challenge-card reveal" data-points="30">
+                    <div class="challenge-icon">🤝</div>
+                    <span class="challenge-type">RESPECT</span>
+                    <h3>احترم الاختلاف</h3>
+                    <p>تفاعل باحترام مع رأي يختلف عن رأيك.</p>
+                    <button class="challenge-button">أنجزت التحدي +30</button>
+                </article>
+
+                <article class="challenge-card reveal" data-points="30">
+                    <div class="challenge-icon">🛡️</div>
+                    <span class="challenge-type">SAFETY</span>
+                    <h3>احمِ الخصوصية</h3>
+                    <p>تعلّم أهمية الاستئذان قبل نشر صور الآخرين.</p>
+                    <button class="challenge-button">أنجزت التحدي +30</button>
+                </article>
+
+                <article class="challenge-card reveal" data-points="40">
+                    <div class="challenge-icon">🌟</div>
+                    <span class="challenge-type">INSPIRATION</span>
+                    <h3>ألهم الآخرين</h3>
+                    <p>شارك رسالة إيجابية تشجع زملاءك على النجاح.</p>
+                    <button class="challenge-button">أنجزت التحدي +40</button>
+                </article>
+
+                <article class="challenge-card reveal" data-points="40">
+                    <div class="challenge-icon">💡</div>
+                    <span class="challenge-type">AWARENESS</span>
+                    <h3>كن صوت الوعي</h3>
+                    <p>ذكّر من حولك بأهمية التفكير قبل النشر.</p>
+                    <button class="challenge-button">أنجزت التحدي +40</button>
+                </article>
+
+            </div>
+
+            <div class="challenge-completion" id="challengeCompletion" hidden>
+                🎉 أحسنت! لقد أكملت جميع التحديات الإيجابية!
+            </div>
+        </section>
+
+
+        <!-- AWARENESS CARDS -->
+        <section class="section awareness-section">
+            <div class="section-heading reveal">
+                <span class="section-kicker">05 — DIGITAL REMINDERS</span>
+                <h2>رسائل تستحق <span class="gradient-text">أن تتذكرها.</span></h2>
+                <p>بعض الكلمات البسيطة قد تغيّر طريقة استخدامنا للإنترنت.</p>
+            </div>
+
+            <div class="awareness-grid">
+                <div class="awareness-card reveal">
+                    <span>01</span>
+                    <div>💬</div>
+                    <h3>خلف كل حساب إنسان.</h3>
+                    <p>لا تجعل الشاشة سبباً لنسيان مشاعر الآخرين.</p>
+                </div>
+
+                <div class="awareness-card reveal">
+                    <span>02</span>
+                    <div>📸</div>
+                    <h3>الخصوصية حق.</h3>
+                    <p>استأذن دائماً قبل نشر صور أو معلومات الآخرين.</p>
+                </div>
+
+                <div class="awareness-card reveal">
+                    <span>03</span>
+                    <div>🧠</div>
+                    <h3>لا تصدّق كل ما تراه.</h3>
+                    <p>تحقق من المصادر قبل مشاركة الأخبار والمعلومات.</p>
+                </div>
+
+                <div class="awareness-card reveal">
+                    <span>04</span>
+                    <div>🌍</div>
+                    <h3>كن جزءاً من الحل.</h3>
+                    <p>استخدم صوتك الرقمي لدعم الخير والمجتمع.</p>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- FINAL CTA -->
+        <section class="final-cta reveal">
+            <div class="cta-decoration">✦</div>
+            <span class="section-kicker">YOUR VOICE MATTERS</span>
+            <h2>منشور واحد قد يغيّر<br><span class="gradient-text">الكثير.</span></h2>
+            <p>لا تكن مجرد مستخدم لوسائل التواصل، كن مستخدماً واعياً ومسؤولاً.</p>
+            <a href="#pledge" class="primary-button">قدّم تعهدك الرقمي ←</a>
+        </section>
+
+
+        <!-- PLEDGE -->
+        <section class="section pledge-section" id="pledge">
+            <div class="section-heading reveal">
+                <span class="section-kicker">06 — THE DIGITAL PLEDGE</span>
+                <h2>أنا أختار أن أكون <span class="gradient-text">صوتاً إيجابياً.</span></h2>
+                <p>كل تغيير يبدأ بقرار، وهذا قرارك اليوم.</p>
+            </div>
+
+            <div class="pledge-card reveal">
+                <div class="pledge-header">
+                    <span class="pledge-emblem">✦</span>
+                    <span>DIGITAL CITIZENSHIP COMMITMENT</span>
+                </div>
+
+                <h3>التعهد الرقمي</h3>
+
+                <p class="pledge-description">
+                    أتعهد أمام نفسي ومجتمعي أن أكون مستخدماً مسؤولاً
+                    لوسائل التواصل الاجتماعي، وأن أجعل كلماتي وتصرفاتي
+                    انعكاساً للاحترام والوعي والإيجابية.
+                </p>
+
+                <div class="pledge-points">
+                    <div>✓ سأحترم الآخرين وآراءهم المختلفة.</div>
+                    <div>✓ لن أشارك في التنمر أو الإساءة الرقمية.</div>
+                    <div>✓ سأفكر قبل نشر أي تعليق أو صورة.</div>
+                    <div>✓ سأحافظ على خصوصيتي وخصوصية الآخرين.</div>
+                    <div>✓ سأتحقق من المعلومات قبل نشرها.</div>
+                    <div>✓ سأستخدم الإنترنت لنشر الخير والمعرفة.</div>
+                </div>
+
+                <form id="pledgeForm">
+                    <label for="studentName">اسم الطالب / الطالبة</label>
+                    <input type="text" id="studentName" placeholder="اكتب اسمك هنا..." maxlength="60" required>
+
+                    <label class="pledge-check">
+                        <input type="checkbox" id="pledgeAgree" required>
+                        <span>أوافق على هذا التعهد وألتزم بمبادئه.</span>
+                    </label>
+
+                    <button type="submit" class="primary-button pledge-submit">
+                        أؤكد تعهدي الرقمي ✦
+                    </button>
+                </form>
+
+                <div id="pledgeSuccess" class="pledge-success" hidden>
+                    <div class="success-icon">✓</div>
+                    <h3>شكراً لك!</h3>
+                    <p id="pledgeGreeting"></p>
+                    <strong>أنت الآن جزء من التغيير الإيجابي.</strong>
+                    <button id="downloadPledge" class="secondary-button">تحميل شهادة التعهد ↓</button>
+                </div>
+
+                <div class="pledge-footer">
+                    THINK BEFORE YOU POST • BE KIND • BE RESPONSIBLE
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <a href="#home" class="brand footer-brand">
+            <span class="brand-icon">✦</span>
+            <span>قبل ما تكبس <strong>نشر</strong></span>
+        </a>
+
+        <p>مبادرة رقمية لتعزيز الوعي والمشاركة المجتمعية.</p>
+
+        <div class="footer-message">كلمتك مسؤولية، وأثرك اختيارك.</div>
+
+        <div class="footer-bottom">
+            <span>© 2026 — BEFORE YOU POST</span>
+            <a href="#home">العودة إلى الأعلى ↑</a>
+        </div>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
